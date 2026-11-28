@@ -1,33 +1,33 @@
-![purrworks — small building blocks for agents with claws](https://raw.githubusercontent.com/purrworks/.github/main/assets/banner.svg)
+![purrworks — small pieces, useful agents, real claws](https://raw.githubusercontent.com/purrworks/.github/main/assets/banner.svg)
 
-## A little kit, not a platform.
+## Small pieces. Useful agents.
 
-We make small, composable pieces for applications that build their own agents.
-No control plane to adopt, no conversation to hand over, and no daemon required.
+purrworks makes agent products and the building blocks beneath them.
 
-Our first project is **[purr](https://github.com/purrworks/purr)**, a Rust kit for
-messages, models, tools, sandboxed execution, and skills.
+We care about agents that do useful work in the world: focused, understandable,
+and explicit about what they can touch. Some of that work becomes a product. Some
+of it becomes a small piece other applications can use for themselves.
 
-### The pieces
+### What we are building
 
-| Piece | What it gives your application |
-| --- | --- |
-| **Messages** | Structured conversations, from text and media to tool calls and results. |
-| **Models** | Model identity, capabilities, native call shapes, streaming, and accounting. |
-| **Tools** | A registry for your own tools, plus a built-in `exec` for running commands. |
-| **Sandbox** | Explicit boundaries for files, network, environment, and execution resources. |
-| **Skills** | Small, discoverable instructions with a name, a summary, and a body to read. |
+**[purr](https://github.com/purrworks/purr)** is our foundational Rust kit for
+assembling agents from messages, models, tools, sandboxed execution, and skills.
+It is one building block of purrworks, not the whole story.
 
-### How we think
+Alongside it, we are exploring focused agent products — including persona agents
+with their own character, tools, and ways of working. Each product can use the
+kit, but none of them defines the organisation.
 
-- **Your application owns the conversation.** There is no second copy to keep in
-  sync.
-- **Capabilities are explicit.** A tool gets what it declared, not everything the
-  host happened to assemble around it.
-- **Boundaries have one door.** Files and skill bodies follow the same file
-  restrictions.
-- **Start with a useful library.** A runtime or a service should exist only when
-  a real problem asks for one.
+### What stays constant
+
+- **Useful before grand.** A product should solve a real problem before it grows
+  an abstraction around one.
+- **The application owns the conversation.** There is no hidden second copy to
+  reconcile.
+- **Capabilities are explicit.** An agent receives the tools and boundaries it is
+  meant to have, not everything that happens to be nearby.
+- **Small pieces, real products.** Build the foundation as the products teach us
+  what belongs in it.
 
 <p>
   <a href="https://github.com/purrworks/purr"><strong>Explore purr →</strong></a>
@@ -35,4 +35,4 @@ messages, models, tools, sandboxed execution, and skills.
   <a href="https://github.com/purrworks/purr/issues">Tell us what you are building</a>
 </p>
 
-<p><sub>Early development. Small pieces. Real claws.</sub></p>
+<p><sub>Early days. Small pieces. Agents with real claws.</sub></p>

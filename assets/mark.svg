@@ -1,29 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">purrworks cat mark</title>
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#211629"/>
-      <stop offset="1" stop-color="#171c26"/>
-    </linearGradient>
-    <linearGradient id="cat" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#efb0ff"/>
-      <stop offset="1" stop-color="#a786dc"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="116" fill="url(#background)"/>
-  <g transform="translate(82 86) scale(0.88)">
-    <path d="M80 108 L54 28 Q50 16 62 22 L140 62 Q172 52 204 62 L282 22 Q294 16 290 28 L264 108 Q292 144 292 198 Q292 318 172 318 Q52 318 52 198 Q52 144 80 108Z" fill="url(#cat)"/>
-    <rect x="106" y="142" width="56" height="64" rx="28" fill="#211629"/>
-    <rect x="206" y="142" width="56" height="64" rx="28" fill="#211629"/>
-    <circle cx="134" cy="166" r="9" fill="#b6f5d5"/>
-    <circle cx="234" cy="166" r="9" fill="#b6f5d5"/>
-    <path d="M162 226 Q172 236 182 226 Q182 216 172 216 Q162 216 162 226Z" fill="#211629"/>
-    <path d="M172 232 Q172 254 146 254 M172 232 Q172 254 198 254" fill="none" stroke="#211629" stroke-width="7" stroke-linecap="round"/>
-    <g fill="none" stroke="#f7f2fb" stroke-width="5" stroke-linecap="round" opacity="0.8">
-      <path d="M112 230 L28 214"/>
-      <path d="M112 250 L22 256"/>
-      <path d="M232 230 L316 214"/>
-      <path d="M232 250 L322 256"/>
-    </g>
-  </g>
+  <title id="title">purrworks: a contented cat with a purring tail</title>
+  <rect width="512" height="512" rx="112" fill="#151310"/>
+  <!-- One open cat contour; the tail keeps going as a low, contented purr. -->
+  <path d="M102 296
+           C66 260 62 222 82 184
+           L66 92
+           L148 132
+           C188 116 234 116 274 132
+           L356 92
+           L340 184
+           C360 222 356 260 320 296"
+        fill="none" stroke="#baf6d8" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M320 296
+           C344 318 358 336 376 324
+           C394 312 406 300 418 312
+           C430 324 436 342 450 330"
+        fill="none" stroke="#baf6d8" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="450" cy="330" r="12" fill="#efb5ff"/>
+  <!-- Closed eyes: the only facial detail, because purring is contentment rather than expression. -->
+  <path d="M134 222 Q154 238 174 222 M262 222 Q282 238 302 222"
+        fill="none" stroke="#efb5ff" stroke-width="14" stroke-linecap="round"/>
 </svg>

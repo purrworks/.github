@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title description">
   <title id="title">purrworks</title>
-  <desc id="description">Small building blocks for agents with claws, with a purple cat peeking over the words.</desc>
+  <desc id="description">Small pieces, useful agents, real claws. A minimal contented cat with a purring tail.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#14111c"/>
@@ -10,10 +10,6 @@
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#efb0ff"/>
       <stop offset="1" stop-color="#b6f5d5"/>
-    </linearGradient>
-    <linearGradient id="cat" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#efb0ff"/>
-      <stop offset="1" stop-color="#a786dc"/>
     </linearGradient>
     <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity="0.055"/>
@@ -25,35 +21,17 @@
 
   <rect width="1440" height="520" rx="28" fill="url(#background)"/>
   <rect width="1440" height="520" rx="28" fill="url(#dots)"/>
-  <circle cx="1160" cy="250" r="170" fill="#c884ef" opacity="0.18" filter="url(#glow)"/>
+  <circle cx="1190" cy="250" r="180" fill="#c884ef" opacity="0.14" filter="url(#glow)"/>
   <circle cx="1320" cy="80" r="70" fill="#b6f5d5" opacity="0.08" filter="url(#glow)"/>
 
   <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
-    <text x="96" y="116" fill="#b6f5d5" font-size="22" font-weight="650" letter-spacing="4">A LITTLE KIT, NOT A PLATFORM</text>
+    <text x="96" y="116" fill="#b6f5d5" font-size="22" font-weight="650" letter-spacing="4">AGENT TOOLS &amp; PRODUCTS</text>
     <text x="88" y="220" fill="#f7f2fb" font-size="92" font-weight="760" letter-spacing="-4">purrworks</text>
-    <text x="96" y="304" fill="#e6dced" font-size="38" font-weight="450">Small building blocks for agents with claws.</text>
-    <text x="96" y="366" fill="#aa9db8" font-size="24">Messages, models, tools, sandbox, and skills — assembled by your application.</text>
-    <rect x="96" y="414" width="290" height="48" rx="24" fill="url(#accent)"/>
-    <text x="136" y="446" fill="#211629" font-size="22" font-weight="700">Meet purr ↗</text>
+    <text x="96" y="304" fill="#e6dced" font-size="40" font-weight="450">Small pieces. Useful agents. Real claws.</text>
+    <text x="96" y="366" fill="#aa9db8" font-size="24">A kit, focused agent products, and whatever they teach us next.</text>
+    <rect x="96" y="414" width="342" height="48" rx="24" fill="url(#accent)"/>
+    <text x="126" y="446" fill="#211629" font-size="22" font-weight="700">Explore purrworks ↗</text>
   </g>
 
-  <g transform="translate(1060 86)">
-    <path d="M80 108 L54 28 Q50 16 62 22 L140 62 Q172 52 204 62 L282 22 Q294 16 290 28 L264 108 Q292 144 292 198 Q292 318 172 318 Q52 318 52 198 Q52 144 80 108Z" fill="url(#cat)"/>
-    <path d="M76 106 L62 48 L118 76" fill="none" stroke="#d694ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
-    <path d="M226 76 L282 48 L268 106" fill="none" stroke="#d694ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
-    <rect x="106" y="142" width="56" height="64" rx="28" fill="#211629"/>
-    <rect x="206" y="142" width="56" height="64" rx="28" fill="#211629"/>
-    <circle cx="134" cy="166" r="9" fill="#b6f5d5"/>
-    <circle cx="234" cy="166" r="9" fill="#b6f5d5"/>
-    <path d="M162 226 Q172 236 182 226 Q182 216 172 216 Q162 216 162 226Z" fill="#211629"/>
-    <path d="M172 232 Q172 254 146 254 M172 232 Q172 254 198 254" fill="none" stroke="#211629" stroke-width="7" stroke-linecap="round"/>
-    <g fill="none" stroke="#f7f2fb" stroke-width="5" stroke-linecap="round" opacity="0.8">
-      <path d="M112 230 L28 214"/>
-      <path d="M112 250 L22 256"/>
-      <path d="M232 230 L316 214"/>
-      <path d="M232 250 L322 256"/>
-    </g>
-    <path d="M118 308 Q80 350 30 340" fill="none" stroke="#efb0ff" stroke-width="12" stroke-linecap="round" opacity="0.75"/>
-    <circle cx="28" cy="340" r="8" fill="#b6f5d5"/>
-  </g>
+  <image x="960" y="36" width="420" height="420" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+CiAgPHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9IiMxNTEzMTAiLz4KICA8IS0tIE9uZSBvcGVuIGNhdCBjb250b3VyOyB0aGUgdGFpbCBrZWVwcyBnb2luZyBhcyBhIGxvdywgY29udGVudGVkIHB1cnIuIC0tPgogIDxwYXRoIGQ9Ik0xMDIgMjk2CiAgICAgICAgICAgQzY2IDI2MCA2MiAyMjIgODIgMTg0CiAgICAgICAgICAgTDY2IDkyCiAgICAgICAgICAgTDE0OCAxMzIKICAgICAgICAgICBDMTg4IDExNiAyMzQgMTE2IDI3NCAxMzIKICAgICAgICAgICBMMzU2IDkyCiAgICAgICAgICAgTDM0MCAxODQKICAgICAgICAgICBDMzYwIDIyMiAzNTYgMjYwIDMyMCAyOTYiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYmFmNmQ4IiBzdHJva2Utd2lkdGg9IjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMzIwIDI5NgogICAgICAgICAgIEMzNDQgMzE4IDM1OCAzMzYgMzc2IDMyNAogICAgICAgICAgIEMzOTQgMzEyIDQwNiAzMDAgNDE4IDMxMgogICAgICAgICAgIEM0MzAgMzI0IDQzNiAzNDIgNDUwIDMzMCIKICAgICAgICBmaWxsPSJub25lIiBzdHJva2U9IiNiYWY2ZDgiIHN0cm9rZS13aWR0aD0iMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjQ1MCIgY3k9IjMzMCIgcj0iMTIiIGZpbGw9IiNlZmI1ZmYiLz4KICA8IS0tIENsb3NlZCBleWVzOiB0aGUgb25seSBmYWNpYWwgZGV0YWlsLCBiZWNhdXNlIHB1cnJpbmcgaXMgY29udGVudG1lbnQgcmF0aGVyIHRoYW4gZXhwcmVzc2lvbi4gLS0+CiAgPHBhdGggZD0iTTEzNCAyMjIgUTE1NCAyMzggMTc0IDIyMiBNMjYyIDIyMiBRMjgyIDIzOCAzMDIgMjIyIgogICAgICAgIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2VmYjVmZiIgc3Ryb2tlLXdpZHRoPSIxNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo="/>
 </svg>
