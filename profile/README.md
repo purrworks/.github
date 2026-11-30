@@ -10,9 +10,9 @@ of it becomes a small piece other applications can use for themselves.
 
 ### What we are building
 
-**[purr](https://github.com/purrworks/purr)** is our foundational Rust kit for
-assembling agents from messages, models, tools, sandboxed execution, and skills.
-It is one building block of purrworks, not the whole story.
+**[purr-kit](https://github.com/purrworks/purr-kit)** is our foundational Rust
+kit for assembling agents from messages, models, tools, sandboxed execution, and
+skills. It is one building block of purrworks, not the whole story.
 
 Alongside it, we are exploring focused agent products — including persona agents
 with their own character, tools, and ways of working. Each product can use the
@@ -30,9 +30,9 @@ kit, but none of them defines the organisation.
   what belongs in it.
 
 <p>
-  <a href="https://github.com/purrworks/purr"><strong>Explore purr →</strong></a>
+  <a href="https://github.com/purrworks/purr-kit"><strong>Explore purr-kit →</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/purrworks/purr/issues">Tell us what you are building</a>
+  <a href="https://github.com/purrworks/purr-kit/issues">Tell us what you are building</a>
 </p>
 
 <p><sub>Early days. Small pieces. Agents with real claws.</sub></p>
